@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <link rel="stylesheet" href="./st.css"> -->
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body class="jetBrains-mono-bold">
+    <main>
+      <h1>ToDo list</h1>
+      <div class="container">
+        <input type="text" placeholder="enter yout task..." required/>
+        <!-- <textarea name="" id=""></textarea> -->
+        <button id="btn">+</button>
+      </div>
+
+      <div class="task">
+        <div class="tasksBox">
+          <h2>Your tasks:</h2>
+        <button class="btnClear">clear</button></div>
+        <ul></ul>
+      </div>
+
+      <div class="history">
+        <div class="historyBox">
+          <h2>History:</h2>
+          <button class="btnClear">clear</button>
+        </div>
+        <ul></ul>
+    </div>
+    </main>
+    <div class="textarea hidden">
+        <textarea></textarea>
+        <button type="submit" id="change">change</button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
